@@ -1185,7 +1185,7 @@
                 "open_issues": 32,
                 "owner": "chrisnolet",
                 "repo": "QuickOutline",
-                "stars": 703,
+                "stars": 704,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:34:34.732Z"
@@ -1991,7 +1991,7 @@
                 "open_issues": 7,
                 "owner": "UnityTechnologies",
                 "repo": "ShaderGraph_ExampleLibrary",
-                "stars": 1928,
+                "stars": 1929,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:34:34.732Z"
@@ -5385,7 +5385,7 @@
                 "open_issues": 133,
                 "owner": "dbrizov",
                 "repo": "NaughtyAttributes",
-                "stars": 5237,
+                "stars": 5238,
                 "topics": [
                   "attributes",
                   "extension",
@@ -6161,7 +6161,7 @@
                 "open_issues": 0,
                 "owner": "kakunpc",
                 "repo": "Assets2Packages",
-                "stars": 26,
+                "stars": 27,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:34:34.732Z"
@@ -8389,10 +8389,10 @@
                 "language": "C#",
                 "license": "MIT",
                 "last_commit": "2026-11-26T16:52:08Z",
-                "open_issues": 5,
+                "open_issues": 6,
                 "owner": "mob-sakai",
                 "repo": "UIEffect",
-                "stars": 7743,
+                "stars": 7746,
                 "topics": [
                   "blur",
                   "burn",
@@ -8942,7 +8942,7 @@
                 "open_issues": 44,
                 "owner": "mob-sakai",
                 "repo": "ParticleEffectForUGUI",
-                "stars": 6064,
+                "stars": 6065,
                 "topics": [
                   "component",
                   "effects",
@@ -9992,7 +9992,7 @@
                 "language": "C#",
                 "license": "MIT",
                 "last_commit": "2026-11-30T12:47:53Z",
-                "open_issues": 0,
+                "open_issues": 1,
                 "owner": "mob-sakai",
                 "repo": "SoftMaskForUGUI",
                 "stars": 2847,
@@ -10178,7 +10178,7 @@
                 "open_issues": 5,
                 "owner": "thisotherthing",
                 "repo": "ui-shapes-kit",
-                "stars": 398,
+                "stars": 399,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:34:34.732Z"
@@ -10199,7 +10199,7 @@
                 "open_issues": 21,
                 "owner": "all-iver",
                 "repo": "shapes2d",
-                "stars": 164,
+                "stars": 165,
                 "topics": [
                   "2d",
                   "art",
@@ -11211,7 +11211,7 @@
                 "open_issues": 20,
                 "owner": "keenanwoodall",
                 "repo": "Deform",
-                "stars": 3705,
+                "stars": 3707,
                 "topics": [
                   "animation",
                   "deformers",
@@ -11351,7 +11351,7 @@
                 "open_issues": 2,
                 "owner": "miguel12345",
                 "repo": "UnityShapes",
-                "stars": 132,
+                "stars": 133,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:34:34.732Z"
@@ -11442,7 +11442,7 @@
                 "open_issues": 9,
                 "owner": "marian42",
                 "repo": "wavefunctioncollapse",
-                "stars": 4881,
+                "stars": 4882,
                 "topics": [
                   "procjam",
                   "unity",
@@ -12676,10 +12676,10 @@
                 "language": "C#",
                 "license": "MIT",
                 "last_commit": "2026-10-06T11:15:15Z",
-                "open_issues": 31,
+                "open_issues": 30,
                 "owner": "Cysharp",
                 "repo": "UniTask",
-                "stars": 11327,
+                "stars": 11332,
                 "topics": [
                   "coroutine",
                   "csharp",
@@ -13174,7 +13174,7 @@
                 "open_issues": 10,
                 "owner": "github-for-unity",
                 "repo": "Unity",
-                "stars": 3224,
+                "stars": 3225,
                 "topics": [
                   "git",
                   "github",
@@ -13461,7 +13461,7 @@
                 "id": 234382398,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-30T08:22:41Z",
+                "last_commit": "2026-12-01T10:26:28Z",
                 "open_issues": 0,
                 "owner": "videolan",
                 "repo": "vlc-unity",
@@ -14822,7 +14822,7 @@
                 "open_issues": 50,
                 "owner": "yasirkula",
                 "repo": "UnityNativeGallery",
-                "stars": 1622,
+                "stars": 1621,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:34:34.732Z"
@@ -16230,7 +16230,7 @@
                 "language": "C#",
                 "license": "MIT",
                 "last_commit": "2026-10-17T05:00:16Z",
-                "open_issues": 1,
+                "open_issues": 2,
                 "owner": "yasirkula",
                 "repo": "UnityAssetUsageDetector",
                 "stars": 2063,
@@ -17834,7 +17834,7 @@
                 "open_issues": 14,
                 "owner": "Tayx94",
                 "repo": "graphy",
-                "stars": 2918,
+                "stars": 2921,
                 "topics": [
                   "fps-counter",
                   "stats-for-nerds",
@@ -18425,7 +18425,7 @@
                 "open_issues": 181,
                 "owner": "Perfare",
                 "repo": "AssetStudio",
-                "stars": 15593,
+                "stars": 15594,
                 "topics": [
                   "unity",
                   "unity3d"
@@ -18449,7 +18449,7 @@
                 "open_issues": 158,
                 "owner": "Perfare",
                 "repo": "Il2CppDumper",
-                "stars": 9709,
+                "stars": 9711,
                 "topics": [
                   "il2cpp",
                   "reverse-engineering",
@@ -18648,7 +18648,7 @@
                 "open_issues": 289,
                 "owner": "Tencent",
                 "repo": "xLua",
-                "stars": 10237,
+                "stars": 10239,
                 "topics": [
                   "csharp",
                   "lua",
@@ -18724,7 +18724,7 @@
                 "open_issues": 6,
                 "owner": "sparklinlabs",
                 "repo": "superpowers-asset-packs",
-                "stars": 1293,
+                "stars": 1323,
                 "topics": [
                   "assets",
                   "cc0",
@@ -18958,7 +18958,7 @@
                 "open_issues": 18,
                 "owner": "ikpil",
                 "repo": "DotRecast",
-                "stars": 969,
+                "stars": 970,
                 "topics": [
                   "ai",
                   "crowd-simulation",
@@ -19003,7 +19003,7 @@
                 "open_issues": 18,
                 "owner": "lettier",
                 "repo": "3d-game-shaders-for-beginners",
-                "stars": 20169,
+                "stars": 20180,
                 "topics": [
                   "3d",
                   "3d-graphics",
@@ -19045,7 +19045,7 @@
                 "open_issues": 5,
                 "owner": "QianMo",
                 "repo": "Unity-Design-Pattern",
-                "stars": 4694,
+                "stars": 4695,
                 "topics": [
                   "bridge-pattern",
                   "command-pattern",
@@ -19115,7 +19115,7 @@
                 "open_issues": 11,
                 "owner": "PokemonUnity",
                 "repo": "PokemonUnity",
-                "stars": 2045,
+                "stars": 2046,
                 "topics": [
                   "legacy",
                   "pokemon",
@@ -19784,7 +19784,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T15:14:21.098Z",
+    "last_updated": "2026-12-01T22:30:27.395Z",
     "original_repository_info": {
       "archived": false,
       "description": "A categorized collection of awesome Unity open source on GitHub (800+)",
@@ -19796,7 +19796,7 @@
       "open_issues": 19,
       "owner": "baba-s",
       "repo": "awesome-unity-open-source-on-github",
-      "stars": 4488,
+      "stars": 4489,
       "topics": [
         "awesome-list",
         "unity",
